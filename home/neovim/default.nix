@@ -37,11 +37,15 @@
   languages = {
     enableFormat = true;
     enableTreesitter = true;
+    bash.enable = true;
+    go.enable = true;
     markdown.enable = true;
     svelte.enable = true;
-    bash.enable = true;
     tex.enable = true;
-    go.enable = true;
+    rust = {
+      enable = true;
+      format.enable = true;
+    };
     python = {
       enable = true;
       lsp.servers = [
