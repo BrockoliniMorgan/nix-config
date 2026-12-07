@@ -9,5 +9,6 @@
         ./keyd.nix
         ./boot
         ./modules
+        ./specialisations
     ];
 }
