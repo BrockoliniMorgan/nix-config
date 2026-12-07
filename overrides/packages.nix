@@ -61,4 +61,6 @@ in
     }
   );
   bat = prev.pkgsStatic.bat;
+  texlab = prev.pkgsStaticOptimised.texlab;
+  tex-fmt = prev.pkgsStaticOptimised.tex-fmt;
 }
