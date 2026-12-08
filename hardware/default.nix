@@ -1,7 +1,7 @@
 { hostName, ... }:
 {
   imports = [
-    ./disko.nix
     ./${hostName}
+    ./disko.nix
   ];
 }

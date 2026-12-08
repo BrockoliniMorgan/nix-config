@@ -10,7 +10,7 @@
           ESP = {
             size = "100%";
             type = "EF00";
-            priority = 1;
+            priority = 400;
             content = {
               type = "filesystem";
               format = "vfat";
@@ -28,7 +28,7 @@
         partitions = {
           luks = {
             size = "100%";
-            priority = 3;
+            priority = 600;
             content = {
               type = "luks";
               name = "cryptmedia";
@@ -50,7 +50,7 @@
         partitions = {
           luks = {
             size = "100%";
-            priority = 2;
+            priority = 500;
             content = {
               type = "luks";
               name = "cryptroot";

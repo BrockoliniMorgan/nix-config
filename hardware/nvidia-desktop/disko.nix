@@ -8,7 +8,7 @@
       partitions = {
         luks = {
           size = "100%";
-          priority = 3;
+          priority = 600;
           content = {
             type = "luks";
             name = "cryptmedia";

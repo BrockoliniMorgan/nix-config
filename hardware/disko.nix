@@ -11,7 +11,7 @@
           name = "ESP";
           size = "2G";
           type = "EF00";
-          priority = 1;
+          priority = 400;
           content = {
             type = "filesystem";
             format = "vfat";
@@ -21,7 +21,7 @@
         luks = {
           name = "luks";
           size = lib.mkDefault "100%";
-          priority = 2;
+          priority = 500;
           content = {
             type = "luks";
             name = "cryptroot";

@@ -7,7 +7,7 @@
         name = "ARCHBOOT";
         size = "1G";
         type = "EF00";
-        priority = 3;
+        priority = 600;
         content = {
           type = "filesystem";
           format = "vfat";
@@ -16,7 +16,7 @@
       arch = {
         name = "arch";
         size = "200G";
-        priority = 4;
+        priority = 700;
         content = {
           type = "filesystem";
           format = "ext4";
@@ -26,7 +26,7 @@
         name = "EXTRABOOT";
         size = "1G";
         type = "EF00";
-        priority = 5;
+        priority = 800;
         content = {
           type = "filesystem";
           format = "vfat";
@@ -35,7 +35,7 @@
       extra = {
         name = "extra";
         size = "200G";
-        priority = 6;
+        priority = 900;
         content = {
           type = "filesystem";
           format = "ext4";
