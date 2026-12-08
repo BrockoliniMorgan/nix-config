@@ -65,7 +65,6 @@
         vivobook = "x86_64-linux";
         thinkpad = "x86_64-linux";
         desktop = "x86_64-linux";
-        red-dell = "x86_64-linux";
       };
       servers = {
         nvidia-desktop = {
@@ -78,6 +77,9 @@
         dell-server = {
           system = "x86_64-linux";
           type = [ "media" ];
+        };
+        red-dell = {
+          system = "x86_64-linux";
         };
       };
 
@@ -102,16 +104,22 @@
           };
         };
 
-      createServer = hostName: { system, type }: {
-        ${hostName} = (createSystem hostName system).extendModules {
-          modules = [
-            ./system/servers
-            {
-              server = { inherit type; };
-            }
-          ];
+      createServer =
+        hostName:
+        {
+          system,
+          type ? [ ],
+        }:
+        {
+          ${hostName} = (createSystem hostName system).extendModules {
+            modules = [
+              ./system/servers
+              {
+                server = { inherit type; };
+              }
+            ];
+          };
         };
-      };
       createWorkstation = hostName: system: {
         ${hostName} = (createSystem hostName system).extendModules {
           modules = [
