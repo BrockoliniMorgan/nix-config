@@ -37,6 +37,7 @@ in
     x11Support = false;
   };
   pipewire = prev.pipewire.override { x11Support = false; };
+  xdg-desktop-portal = prev.xdg-desktop-portal.override { systemdMinimal = prev.systemdLibs; };
   xdg-desktop-portal-gtk = prev.xdg-desktop-portal-gtk.overrideAttrs (
     {
       mesonFlags ? [ ],

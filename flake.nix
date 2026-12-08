@@ -141,6 +141,7 @@
       packages.x86_64-linux = {
         default = allSystems;
         inherit allSystems;
+        pkgs = self.nixosConfigurations.thinkpad.pkgs;
       };
     };
   nixConfig = {
