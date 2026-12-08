@@ -65,7 +65,7 @@
         vivobook = "x86_64-linux";
         thinkpad = "x86_64-linux";
         desktop = "x86_64-linux";
-	red-dell = "x86_64-linux";
+        red-dell = "x86_64-linux";
       };
       servers = {
         nvidia-desktop = {
