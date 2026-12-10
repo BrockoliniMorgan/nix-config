@@ -81,6 +81,10 @@
         red-dell = {
           system = "x86_64-linux";
         };
+        pink-hp = {
+          system = "x86_64-linux";
+          type = [ "dns" ];
+        };
       };
 
       createSystem =
