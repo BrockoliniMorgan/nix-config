@@ -13,6 +13,7 @@
       "8.8.8.8"
       "1.1.1.1"
     ];
+    privacyLevel = 3;
   };
   services.pihole-web.ports = [ 8080 ];
 }
