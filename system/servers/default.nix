@@ -6,5 +6,6 @@
     ./tor.nix
     ./pihole.nix
     ./harmonia.nix
+    ./lidswitch.nix
   ];
 }
