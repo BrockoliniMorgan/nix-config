@@ -62,6 +62,16 @@ in
     }
   );
   bat = prev.pkgsStatic.bat;
+  btop = prev.pkgsStaticOptimised.btop;
+  time = prev.pkgsStatic.time.overrideAttrs (
+    {
+      env ? { },
+      ...
+    }:
+    {
+      env.NIX_CFLAGS_COMPILE = (env.NIX_CFLAGS_COMPILE or "") + " -Os";
+    }
+  );
   texlab = prev.pkgsStaticOptimised.texlab;
   tex-fmt = prev.pkgsStaticOptimised.tex-fmt;
 }
