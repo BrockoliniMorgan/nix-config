@@ -2,6 +2,7 @@ keys:
   - &thinkpad age149ash0ufyuhh6h7qytn0gkx5vwps723kex3842z83n8kdny6dyuq4t27lq
   - &nvidia-desktop age1hjquzw6ve5jy2cyztdazugtlvax9kyhf8knx8xakne0kffc929cq54wv67
   - &red-dell age1rxpqe9vs2q76mk29prr6ddnn3yl5v953nyhj6pnkat8rf4rexc4qq2222m
+  - &pink-hp age10r0w0mzscqq7qm0kuxgv95g84tsh6xmx7ctfahwpyk965sfuuejqsk0ej7
 creation_rules:
   - path_regex: secrets/[^/]+\.(yaml|json|env|ini)$
     key_groups:
@@ -9,3 +10,4 @@ creation_rules:
       - *nvidia-desktop
       - *thinkpad
       - *red-dell
+      - *pink-hp
