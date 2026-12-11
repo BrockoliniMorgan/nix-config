@@ -8,6 +8,9 @@
       {
         url = "https://easylist.to/easylist/easylist.txt";
       }
+      {
+        url = "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts";
+      }
     ];
     settings.dns = {
       specialDomains.iCloudPrivateRelay = false;
