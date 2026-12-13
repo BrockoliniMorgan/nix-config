@@ -11,6 +11,9 @@
       {
         url = "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts";
       }
+      {
+        url = "https://raw.githubusercontent.com/kboghdady/youTube_ads_4_pi-hole/refs/heads/master/youtubelist.txt";
+      }
     ];
     settings.dns = {
       specialDomains.iCloudPrivateRelay = false;
