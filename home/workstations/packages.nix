@@ -12,10 +12,7 @@
   wayland.windowManager.hyprland.portalPackage = null;
 
   home.packages = with pkgs; [
-    libreoffice
-    wineWow64Packages.stableFull
     kicad
     vesktop
-    # dorion
   ];
 }

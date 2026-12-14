@@ -6,6 +6,5 @@
     ".config/BraveSoftware"
     ".local/share/PrismLauncher"
     ".local/share/Steam"
-    ".wine"
   ];
 }
