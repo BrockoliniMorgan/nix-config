@@ -41,6 +41,8 @@
     go.enable = true;
     markdown.enable = true;
     svelte.enable = true;
+    typescript.enable = true;
+    html.enable = true;
     tex.enable = true;
     rust = {
       enable = true;
