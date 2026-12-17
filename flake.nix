@@ -85,6 +85,10 @@
           system = "x86_64-linux";
           type = [ "dns" ];
         };
+        blue-hp = {
+          system = "x86_64-linux";
+          type = [ "dns" ];
+        };
       };
 
       createSystem =
