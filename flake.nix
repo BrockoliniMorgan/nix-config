@@ -63,8 +63,14 @@
       userName = "brock";
       workstations = {
         vivobook = "x86_64-linux";
-        thinkpad = "x86_64-linux";
-        desktop = "x86_64-linux";
+        thinkpad = {
+          system = "x86_64-linux";
+          type = [ "gameclient" ];
+        };
+        desktop = {
+          system = "x86_64-linux";
+          type = [ "gamestream" ];
+        };
       };
       servers = {
         nvidia-desktop = {
@@ -78,9 +84,7 @@
           system = "x86_64-linux";
           type = [ "media" ];
         };
-        red-dell = {
-          system = "x86_64-linux";
-        };
+        red-dell = "x86_64-linux";
         pink-hp = {
           system = "x86_64-linux";
           type = [ "dns" ];
@@ -113,11 +117,11 @@
         };
 
       createServer =
-        hostName:
-        {
-          system,
-          type ? [ ],
-        }:
+        hostName: value:
+        let
+          system = if builtins.typeOf value == "set" then value.system else value;
+          type = if builtins.typeOf value == "set" then value.type else [ ];
+        in
         {
           ${hostName} = (createSystem hostName system).extendModules {
             modules = [
@@ -128,14 +132,23 @@
             ];
           };
         };
-      createWorkstation = hostName: system: {
-        ${hostName} = (createSystem hostName system).extendModules {
-          modules = [
-            ./system/workstations
-            ./home/workstations/nixos-home.nix
-          ];
+      createWorkstation =
+        hostName: value:
+        let
+          system = if builtins.typeOf value == "set" then value.system else value;
+          type = if builtins.typeOf value == "set" then value.type else [ ];
+        in
+        {
+          ${hostName} = (createSystem hostName system).extendModules {
+            modules = [
+              ./system/workstations
+              ./home/workstations/nixos-home.nix
+              {
+                workstation = { inherit type; };
+              }
+            ];
+          };
         };
-      };
 
       treefmtEval = treefmt-nix.lib.evalModule (pkgs-per-system "x86_64-linux") {
         projectRootFile = "flake.nix";

@@ -1,0 +1,3 @@
+{
+  services.sunshine.openFirewall = true;
+}

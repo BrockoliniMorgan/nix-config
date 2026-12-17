@@ -1,5 +1,6 @@
 { pkgs, ... }:
 {
+  workstation.enable = true;
   programs.hyprland.enable = true;
   programs.steam.enable = true;
   services.pipewire.enable = true;

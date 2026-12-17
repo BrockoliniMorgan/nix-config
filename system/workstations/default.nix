@@ -4,6 +4,7 @@
     ./bluetooth.nix
     ./graphics.nix
     ./persistence.nix
+    ./sunshine.nix
     ./projects
   ];
 }
