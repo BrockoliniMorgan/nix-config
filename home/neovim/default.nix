@@ -32,7 +32,8 @@
   utility.sleuth.enable = true;
   theme = {
     enable = true;
-    name = "onedark";
+    default = "onedark";
+    themes.onedark.enable = true;
   };
   languages = {
     enableFormat = true;
